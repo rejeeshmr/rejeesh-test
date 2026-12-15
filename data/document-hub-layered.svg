@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1116" viewBox="0 0 1600 1116" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L9,5 L1,9 Z" fill="#7FA3D6"/></marker></defs>
+<rect width="1600" height="1116" fill="#FFFFFF"/>
+<rect x="0.0" y="0.0" width="1600.0" height="150.0" rx="0" fill="#0B2545" stroke="none" stroke-width="1"/>
+<rect x="0.0" y="0.0" width="10.0" height="150.0" rx="0" fill="#3B82F6" stroke="none" stroke-width="1"/>
+<text x="60.0" y="48.0" font-size="16" font-weight="600" fill="#93C5FD" text-anchor="start" letter-spacing="3">OPEN DOCUMENT HUB  |  LAYERED VIEW</text>
+<text x="60.0" y="96.0" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">A modern content platform around one canonical document</text>
+<text x="62.0" y="130.0" font-size="18" font-weight="400" fill="#CBD5E1" text-anchor="start" letter-spacing="0">Read top to bottom: who uses it, what serves them, what it can do, and what it all rests on.</text>
+<circle cx="58.0" cy="232.0" r="18" fill="#0EA5E9"/>
+<text x="58.0" y="237.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">1</text>
+<text x="86.0" y="237.0" font-size="13" font-weight="700" fill="#0EA5E9" text-anchor="start" letter-spacing="1.6">CONSUMERS</text>
+<text x="86.0" y="260.0" font-size="14" font-weight="400" fill="#475569" text-anchor="start" letter-spacing="0">Who uses it</text>
+<line x1="272.0" y1="194.0" x2="272.0" y2="298.0" stroke="#DCE5F2" stroke-width="2"/>
+<rect x="300.0" y="186.0" width="1260.0" height="120.0" rx="16" fill="#F5F8FD" stroke="#DCE5F2" stroke-width="1"/>
+<line x1="416.7" y1="284.0" x2="416.7" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="322.0" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="322.0" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="416.7" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Pega underwriter</text>
+<text x="416.7" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Workbench</text>
+<line x1="622.0" y1="284.0" x2="622.0" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="527.3" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="527.3" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="622.0" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Email + portal</text>
+<text x="622.0" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Intake • correspondence</text>
+<line x1="827.3" y1="284.0" x2="827.3" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="732.7" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="732.7" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="827.3" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Duck Creek</text>
+<text x="827.3" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Rating • quote • policy</text>
+<line x1="1032.7" y1="284.0" x2="1032.7" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="938.0" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="938.0" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="1032.7" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Analytics</text>
+<text x="1032.7" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Search • reports • insights</text>
+<line x1="1238.0" y1="284.0" x2="1238.0" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="1143.3" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="1143.3" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="1238.0" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">AI + automation</text>
+<text x="1238.0" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Summaries • extraction</text>
+<line x1="1443.3" y1="284.0" x2="1443.3" y2="348.0" stroke="#93B4E0" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<rect x="1348.7" y="208.0" width="189.3" height="76.0" rx="12" fill="#FFFFFF" stroke="#CFDCEE" stroke-width="1"/>
+<rect x="1348.7" y="208.0" width="189.3" height="5.0" rx="2" fill="#0EA5E9" stroke="none" stroke-width="1"/>
+<text x="1443.3" y="244.0" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Operations apps</text>
+<text x="1443.3" y="266.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Service • case tools</text>
+<circle cx="58.0" cy="384.0" r="18" fill="#1E3A8A"/>
+<text x="58.0" y="389.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">2</text>
+<text x="86.0" y="389.0" font-size="13" font-weight="700" fill="#1E3A8A" text-anchor="start" letter-spacing="1.6">ECM SOLUTION</text>
+<text x="86.0" y="412.0" font-size="14" font-weight="400" fill="#475569" text-anchor="start" letter-spacing="0">What serves them</text>
+<line x1="272.0" y1="358.0" x2="272.0" y2="438.0" stroke="#DCE5F2" stroke-width="2"/>
+<rect x="300.0" y="350.0" width="1260.0" height="96.0" rx="16" fill="#1E3A8A" stroke="none" stroke-width="1"/>
+<text x="332.0" y="394.0" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">ECM solution</text>
+<text x="332.0" y="420.0" font-size="14" font-weight="400" fill="#BFD3F5" text-anchor="start" letter-spacing="0">One governed platform for every app</text>
+<rect x="720.0" y="368.0" width="260.0" height="60.0" rx="12" fill="#2B4BA6" stroke="#4C6BC4" stroke-width="1"/>
+<text x="850.0" y="394.0" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Repository</text>
+<text x="850.0" y="414.0" font-size="12.5" font-weight="400" fill="#C7D7F5" text-anchor="middle" letter-spacing="0">Store • version • render</text>
+<rect x="998.0" y="368.0" width="260.0" height="60.0" rx="12" fill="#2B4BA6" stroke="#4C6BC4" stroke-width="1"/>
+<text x="1128.0" y="394.0" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Services</text>
+<text x="1128.0" y="414.0" font-size="12.5" font-weight="400" fill="#C7D7F5" text-anchor="middle" letter-spacing="0">APIs • events • workflow engine</text>
+<rect x="1276.0" y="368.0" width="260.0" height="60.0" rx="12" fill="#2B4BA6" stroke="#4C6BC4" stroke-width="1"/>
+<text x="1406.0" y="394.0" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Security</text>
+<text x="1406.0" y="414.0" font-size="12.5" font-weight="400" fill="#C7D7F5" text-anchor="middle" letter-spacing="0">Identity • encryption • policy</text>
+<circle cx="58.0" cy="651.0" r="18" fill="#2563EB"/>
+<text x="58.0" y="656.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">3</text>
+<text x="86.0" y="656.0" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start" letter-spacing="1.6">CAPABILITIES</text>
+<text x="86.0" y="679.0" font-size="14" font-weight="400" fill="#475569" text-anchor="start" letter-spacing="0">What it can do</text>
+<line x1="272.0" y1="498.0" x2="272.0" y2="832.0" stroke="#DCE5F2" stroke-width="2"/>
+<rect x="300.0" y="490.0" width="1260.0" height="350.0" rx="16" fill="#F5F8FD" stroke="#DCE5F2" stroke-width="1"/>
+<line x1="466.5" y1="448.0" x2="466.5" y2="510.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="466.5" y1="842.0" x2="466.5" y2="882.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="322.0" y="512.0" width="289.0" height="306.0" rx="14" fill="#ECFEFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="322.0" y="512.0" width="289.0" height="58.0" rx="14" fill="#0891B2" stroke="none" stroke-width="1"/>
+<text x="466.5" y="538.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Capture &amp; enrich</text>
+<text x="466.5" y="558.0" font-size="12.5" font-weight="400" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">3 capabilities</text>
+<rect x="334.0" y="584.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="334.0" y="596.0" width="4.0" height="46.0" rx="2" fill="#0891B2" stroke="none" stroke-width="1"/>
+<text x="468.5" y="615.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Capture + ingestion</text>
+<text x="468.5" y="636.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Intake • dedupe • split</text>
+<rect x="334.0" y="666.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="334.0" y="678.0" width="4.0" height="46.0" rx="2" fill="#0891B2" stroke="none" stroke-width="1"/>
+<text x="468.5" y="697.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Classify + extract</text>
+<text x="468.5" y="718.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Types • key fields</text>
+<rect x="334.0" y="748.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="334.0" y="760.0" width="4.0" height="46.0" rx="2" fill="#0891B2" stroke="none" stroke-width="1"/>
+<text x="468.5" y="779.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Metadata + taxonomy</text>
+<text x="468.5" y="800.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Shared terms • tags</text>
+<line x1="775.5" y1="448.0" x2="775.5" y2="510.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="775.5" y1="842.0" x2="775.5" y2="882.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="631.0" y="512.0" width="289.0" height="306.0" rx="14" fill="#F0F9FF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="631.0" y="512.0" width="289.0" height="58.0" rx="14" fill="#0284C7" stroke="none" stroke-width="1"/>
+<text x="775.5" y="538.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Find &amp; understand</text>
+<text x="775.5" y="558.0" font-size="12.5" font-weight="400" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">3 capabilities</text>
+<rect x="643.0" y="584.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="643.0" y="596.0" width="4.0" height="46.0" rx="2" fill="#0284C7" stroke="none" stroke-width="1"/>
+<text x="777.5" y="615.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Semantic search</text>
+<text x="777.5" y="636.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Meaning • filters • full text</text>
+<rect x="643.0" y="666.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="643.0" y="678.0" width="4.0" height="46.0" rx="2" fill="#0284C7" stroke="none" stroke-width="1"/>
+<text x="777.5" y="697.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Version + link map</text>
+<text x="777.5" y="718.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">History • account • policy</text>
+<rect x="643.0" y="748.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="643.0" y="760.0" width="4.0" height="46.0" rx="2" fill="#0284C7" stroke="none" stroke-width="1"/>
+<text x="777.5" y="779.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">AI assist + summaries</text>
+<text x="777.5" y="800.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Grounded insights</text>
+<line x1="1084.5" y1="448.0" x2="1084.5" y2="510.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="1084.5" y1="842.0" x2="1084.5" y2="882.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="940.0" y="512.0" width="289.0" height="306.0" rx="14" fill="#EFF6FF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="940.0" y="512.0" width="289.0" height="58.0" rx="14" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="1084.5" y="538.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Process &amp; connect</text>
+<text x="1084.5" y="558.0" font-size="12.5" font-weight="400" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">3 capabilities</text>
+<rect x="952.0" y="584.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="952.0" y="596.0" width="4.0" height="46.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="1086.5" y="615.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Workflow + review</text>
+<text x="1086.5" y="636.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Routing • exceptions</text>
+<rect x="952.0" y="666.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="952.0" y="678.0" width="4.0" height="46.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="1086.5" y="697.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">APIs + integrations</text>
+<text x="1086.5" y="718.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Events • app connections</text>
+<rect x="952.0" y="748.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="952.0" y="760.0" width="4.0" height="46.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1"/>
+<text x="1086.5" y="779.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Content lifecycle</text>
+<text x="1086.5" y="800.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Archive • records • expiry</text>
+<line x1="1393.5" y1="448.0" x2="1393.5" y2="510.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="1393.5" y1="842.0" x2="1393.5" y2="882.0" stroke="#93B4E0" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="1249.0" y="512.0" width="289.0" height="306.0" rx="14" fill="#EEF2FF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="1249.0" y="512.0" width="289.0" height="58.0" rx="14" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text x="1393.5" y="538.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">Govern &amp; protect</text>
+<text x="1393.5" y="558.0" font-size="12.5" font-weight="400" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">3 capabilities</text>
+<rect x="1261.0" y="584.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="1261.0" y="596.0" width="4.0" height="46.0" rx="2" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text x="1395.5" y="615.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Retention + legal hold</text>
+<text x="1395.5" y="636.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Preserve • dispose • prove</text>
+<rect x="1261.0" y="666.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="1261.0" y="678.0" width="4.0" height="46.0" rx="2" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text x="1395.5" y="697.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Audit + lineage</text>
+<text x="1395.5" y="718.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Views • changes • source</text>
+<rect x="1261.0" y="748.0" width="265.0" height="70.0" rx="10" fill="#FFFFFF" stroke="#D6E2F3" stroke-width="1"/>
+<rect x="1261.0" y="760.0" width="4.0" height="46.0" rx="2" fill="#4F46E5" stroke="none" stroke-width="1"/>
+<text x="1395.5" y="779.0" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="0">Governance + access</text>
+<text x="1395.5" y="800.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" letter-spacing="0">Roles • encryption • PII</text>
+<circle cx="58.0" cy="926.0" r="18" fill="#0B2545"/>
+<text x="58.0" y="931.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">4</text>
+<text x="86.0" y="931.0" font-size="13" font-weight="700" fill="#0B2545" text-anchor="start" letter-spacing="1.6">FOUNDATION</text>
+<text x="86.0" y="954.0" font-size="14" font-weight="400" fill="#475569" text-anchor="start" letter-spacing="0">What it all rests on</text>
+<line x1="272.0" y1="892.0" x2="272.0" y2="988.0" stroke="#DCE5F2" stroke-width="2"/>
+<rect x="300.0" y="884.0" width="1260.0" height="112.0" rx="16" fill="#0B2545" stroke="none" stroke-width="1"/>
+<rect x="332.0" y="912.0" width="44.0" height="56.0" rx="6" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="342.0" y="926.0" width="24.0" height="3.0" rx="1.5" fill="#0B2545" stroke="none" stroke-width="1"/>
+<rect x="342.0" y="937.0" width="24.0" height="3.0" rx="1.5" fill="#0B2545" stroke="none" stroke-width="1"/>
+<rect x="342.0" y="948.0" width="16.0" height="3.0" rx="1.5" fill="#0B2545" stroke="none" stroke-width="1"/>
+<text x="398.0" y="936.0" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Canonical document</text>
+<text x="398.0" y="962.0" font-size="14" font-weight="400" fill="#BFD3F5" text-anchor="start" letter-spacing="0">Versioned • stored once • the single source of truth</text>
+<rect x="814.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="870.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">One version</text>
+<rect x="936.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="992.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">One ID</text>
+<rect x="1058.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="1114.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">Metadata</text>
+<rect x="1180.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="1236.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">Audit trail</text>
+<rect x="1302.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="1358.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">Retention</text>
+<rect x="1424.0" y="920.0" width="112.0" height="40.0" rx="20" fill="#16325C" stroke="#2F5A94" stroke-width="1"/>
+<text x="1480.0" y="945.0" font-size="13" font-weight="600" fill="#E0ECFF" text-anchor="middle" letter-spacing="0">Permissions</text>
+<rect x="300.0" y="1032.0" width="1260.0" height="54.0" rx="12" fill="#EEF4FC" stroke="#DCE5F2" stroke-width="1"/>
+<text x="930.0" y="1066.0" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle" letter-spacing="0">One source of truth  •  grouped capabilities  •  one governed ECM layer  •  connected consumers</text>
+</svg>

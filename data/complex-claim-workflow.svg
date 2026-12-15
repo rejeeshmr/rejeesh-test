@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2445" height="1218" viewBox="0 0 2445 1218" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9 Z" fill="#2F8F95"/></marker></defs>
+<rect width="2445" height="1218" fill="#F3F6F7"/>
+<text x="1222.5" y="64.0" font-size="42" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0.5" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">COMPLEX COMMERCIAL CLAIM: HOW DOCUMENTS FLOW THROUGH THE ECM</text>
+<text x="1222.5" y="100.0" font-size="19" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">From first report to closed file: evidence captured once, sensitive records protected, every decision traceable</text>
+<rect x="40.0" y="128.0" width="2365.0" height="64.0" rx="14" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.5"/>
+<rect x="40.0" y="128.0" width="194.0" height="64.0" rx="14" fill="#1C2B4A" stroke="none" stroke-width="1.5"/>
+<rect x="214.0" y="128.0" width="20.0" height="64.0" rx="0" fill="#1C2B4A" stroke="none" stroke-width="1.5"/>
+<text x="60.0" y="158.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.6" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">WHAT ARRIVES</text>
+<text x="60.0" y="177.0" font-size="12.5" font-weight="400" fill="#C9D6EA" text-anchor="start" letter-spacing="0" font-style="italic">A typical claim file</text>
+<rect x="254.0" y="142.0" width="129.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="265.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M269.0,156.0 L279.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269.0,160.0 L279.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269.0,164.0 L275.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Loss notice</text>
+<rect x="545.0" y="142.0" width="150.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="556.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M560.0,156.0 L570.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.0,160.0 L570.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.0,164.0 L566.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="583.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Photos + video</text>
+<rect x="857.0" y="142.0" width="192.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="868.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M872.0,156.0 L882.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M872.0,160.0 L882.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M872.0,164.0 L878.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="895.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Police / fire report</text>
+<rect x="1211.0" y="142.0" width="157.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="1222.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1226.0,156.0 L1236.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1226.0,160.0 L1236.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1226.0,164.0 L1232.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1249.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Adjuster report</text>
+<rect x="1530.0" y="142.0" width="192.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="1541.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1545.0,156.0 L1555.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1545.0,160.0 L1555.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1545.0,164.0 L1551.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1568.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Estimates + invoices</text>
+<rect x="1884.0" y="142.0" width="213.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="1895.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1899.0,156.0 L1909.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1899.0,160.0 L1909.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1899.0,164.0 L1905.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1922.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Medical records + bills</text>
+<rect x="2259.0" y="142.0" width="136.0" height="36.0" rx="18" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.3"/>
+<rect x="2270.0" y="149.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M2274.0,156.0 L2284.0,156.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2274.0,160.0 L2284.0,160.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2274.0,164.0 L2280.0,164.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2297.0" y="165.0" font-size="12.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Legal papers</text>
+<rect x="244.0" y="218.0" width="2161.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="40.0" y="218.0" width="204.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="53.0" y="263.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<rect x="65.0" y="273.0" width="18.0" height="22.0" rx="2" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<rect x="69.5" y="278.0" width="3.0" height="3.0" rx="0.5" fill="#2F8F95" stroke="none" stroke-width="1.5"/>
+<rect x="69.5" y="283.5" width="3.0" height="3.0" rx="0.5" fill="#2F8F95" stroke="none" stroke-width="1.5"/>
+<rect x="75.5" y="278.0" width="3.0" height="3.0" rx="0.5" fill="#2F8F95" stroke="none" stroke-width="1.5"/>
+<rect x="75.5" y="283.5" width="3.0" height="3.0" rx="0.5" fill="#2F8F95" stroke="none" stroke-width="1.5"/>
+<rect x="72.0" y="289.0" width="4.0" height="6.0" rx="0.5" fill="#2F8F95" stroke="none" stroke-width="1.5"/>
+<text x="104.0" y="281.0" font-size="14.5" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Insured</text>
+<text x="104.0" y="300.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0" font-style="italic">Reports the loss</text>
+<rect x="244.0" y="350.0" width="2161.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="40.0" y="350.0" width="204.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="53.0" y="395.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<rect x="63.0" y="405.0" width="9.0" height="9.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<rect x="63.0" y="418.0" width="9.0" height="9.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<rect x="76.0" y="405.0" width="9.0" height="9.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<rect x="76.0" y="418.0" width="9.0" height="9.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<text x="104.0" y="413.0" font-size="14.5" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Outside parties</text>
+<text x="104.0" y="432.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0" font-style="italic">Adjusters • vendors</text>
+<rect x="244.0" y="482.0" width="2161.0" height="152.0" rx="0" fill="#E3F1F2" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="40.0" y="482.0" width="204.0" height="152.0" rx="0" fill="#1C2B4A" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="53.0" y="537.0" width="42.0" height="42.0" rx="11" fill="#2A3C60" stroke="none" stroke-width="1.5"/>
+<ellipse cx="74.0" cy="550.0" rx="10" ry="3.6" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M64.0,550.0 L64.0,566.0" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84.0,550.0 L84.0,566.0" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="74.0" cy="566.0" rx="10" ry="3.6" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="104.0" y="555.0" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">ECM solution</text>
+<text x="104.0" y="574.0" font-size="11.5" font-weight="400" fill="#C9D6EA" text-anchor="start" letter-spacing="0" font-style="italic">Capabilities at work</text>
+<rect x="244.0" y="634.0" width="2161.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="40.0" y="634.0" width="204.0" height="132.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="53.0" y="679.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<rect x="65.0" y="689.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M69.0,695.0 L79.0,695.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.5,703.0 L72.5,706.0 L78.5,700.0" fill="none" stroke="#2F8F95" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104.0" y="697.0" font-size="14.5" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Legal + recovery</text>
+<text x="104.0" y="716.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0" font-style="italic">Counsel • subrogation</text>
+<rect x="244.0" y="766.0" width="2161.0" height="136.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="40.0" y="766.0" width="204.0" height="136.0" rx="0" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.2"/>
+<rect x="53.0" y="813.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<ellipse cx="74.0" cy="828.5" rx="5" ry="5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M64.0,845.0 L65.0,840.0 L69.0,836.5 L79.0,836.5 L83.0,840.0 L84.0,845.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104.0" y="831.0" font-size="14.5" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Claims handler</text>
+<text x="104.0" y="850.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0" font-style="italic">Claims system</text>
+<rect x="260.5" y="235.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.4"/>
+<text x="334.5" y="262.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Report loss</text>
+<text x="334.5" y="281.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Portal, email or</text>
+<text x="334.5" y="296.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">phone; photos and</text>
+<text x="334.5" y="311.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">police report</text>
+<ellipse cx="263.5" cy="238.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="263.5" y="242.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">1</text>
+<rect x="425.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="499.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Open claim file</text>
+<text x="499.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">One claim ID for</text>
+<text x="499.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">every channel;</text>
+<text x="499.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">repeats removed</text>
+<rect x="433.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="499.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Capture + ingestion</text>
+<ellipse cx="428.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="428.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="590.5" y="785.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="664.5" y="812.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Set up claim</text>
+<text x="664.5" y="831.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Check coverage;</text>
+<text x="664.5" y="846.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">set first reserve;</text>
+<text x="664.5" y="861.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">ask for evidence</text>
+<ellipse cx="593.5" cy="788.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="593.5" y="792.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="755.5" y="367.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.4"/>
+<text x="829.5" y="394.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Send evidence</text>
+<text x="829.5" y="413.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Adjuster report,</text>
+<text x="829.5" y="428.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">estimates, invoices,</text>
+<text x="829.5" y="443.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">medical bills</text>
+<ellipse cx="758.5" cy="370.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="758.5" y="374.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">4</text>
+<rect x="920.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="994.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Sort + extract</text>
+<text x="994.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Label each doc;</text>
+<text x="994.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">pull amounts,</text>
+<text x="994.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">dates, parties</text>
+<rect x="928.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="994.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Classify + extract</text>
+<ellipse cx="923.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="923.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">5</text>
+<rect x="1085.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1159.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Restrict + mask</text>
+<text x="1159.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Medical records to</text>
+<text x="1159.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">claim team only;</text>
+<text x="1159.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">PII masked</text>
+<rect x="1093.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="1159.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Governance + access</text>
+<ellipse cx="1088.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1088.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">6</text>
+<rect x="1250.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1324.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Summarize file</text>
+<text x="1324.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Timeline + key facts,</text>
+<text x="1324.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">each linked to its</text>
+<text x="1324.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">source page</text>
+<rect x="1258.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="1324.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">AI assist + summaries</text>
+<ellipse cx="1253.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1253.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">7</text>
+<rect x="1250.5" y="785.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1324.5" y="812.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Review evidence</text>
+<text x="1324.5" y="831.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Reads summary;</text>
+<text x="1324.5" y="846.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">opens source pages</text>
+<text x="1324.5" y="861.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">to confirm</text>
+<ellipse cx="1253.5" cy="788.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1253.5" y="792.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="1415.5" y="785.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1489.5" y="812.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Approve payment</text>
+<text x="1489.5" y="831.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Reserve and</text>
+<text x="1489.5" y="846.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">payment signed off</text>
+<ellipse cx="1418.5" cy="788.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1418.5" y="792.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="1415.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1489.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Record approval</text>
+<text x="1489.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Who approved what,</text>
+<text x="1489.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">based on which</text>
+<text x="1489.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">document</text>
+<rect x="1423.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="1489.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Audit + lineage</text>
+<ellipse cx="1418.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1418.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">9b</text>
+<rect x="1580.5" y="651.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1654.5" y="678.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Recover costs</text>
+<text x="1654.5" y="697.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Claim against the</text>
+<text x="1654.5" y="712.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">at-fault party&#x27;s</text>
+<text x="1654.5" y="727.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">insurer</text>
+<ellipse cx="1583.5" cy="654.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1583.5" y="658.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="1580.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1654.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Redacted pack</text>
+<text x="1654.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Copy without</text>
+<text x="1654.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">personal data;</text>
+<text x="1654.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">original untouched</text>
+<rect x="1588.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="1654.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Governance + access</text>
+<ellipse cx="1583.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1583.5" y="505.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">10b</text>
+<polygon points="1819.5,782.0 1881.5,834.0 1819.5,886.0 1757.5,834.0" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="1819.5" y="832.0" font-size="12.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Lawsuit</text>
+<text x="1819.5" y="848.0" font-size="12.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">filed?</text>
+<ellipse cx="1777.5" cy="800.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1777.5" y="804.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="1910.5" y="651.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1984.5" y="678.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Defend claim</text>
+<text x="1984.5" y="697.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Counsel reviews</text>
+<text x="1984.5" y="712.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">the file; sends</text>
+<text x="1984.5" y="727.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">hold notice</text>
+<ellipse cx="1913.5" cy="654.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1913.5" y="658.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="1910.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="1984.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Freeze file</text>
+<text x="1984.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Legal hold: no</text>
+<text x="1984.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">edits or deletes</text>
+<text x="1984.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">until case ends</text>
+<rect x="1918.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="1984.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Retention + legal hold</text>
+<ellipse cx="1913.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="1913.5" y="505.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">12b</text>
+<rect x="2075.5" y="785.0" width="148.0" height="98.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="2149.5" y="812.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Close claim</text>
+<text x="2149.5" y="831.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Final payment;</text>
+<text x="2149.5" y="846.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">suit settled</text>
+<text x="2149.5" y="861.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">or none filed</text>
+<ellipse cx="2078.5" cy="788.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="2078.5" y="792.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="2240.5" y="498.0" width="148.0" height="120.0" rx="12" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.6"/>
+<text x="2314.5" y="525.0" font-size="13.5" font-weight="700" fill="#1C2B4A" text-anchor="middle" letter-spacing="0">Start retention</text>
+<text x="2314.5" y="544.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">Hold lifted;</text>
+<text x="2314.5" y="559.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">retention clock</text>
+<text x="2314.5" y="574.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle" letter-spacing="0">starts at closure</text>
+<rect x="2248.5" y="590.0" width="132.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="2314.5" y="604.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Content lifecycle</text>
+<ellipse cx="2243.5" cy="501.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="2243.5" y="505.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">14</text>
+<path d="M408.5,284.0 L499.5,284.0 L499.5,496.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M573.5,558.0 L664.5,558.0 L664.5,783.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M738.5,834.0 L829.5,834.0 L829.5,467.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<text x="837.5" y="654.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Request evidence</text>
+<path d="M903.5,416.0 L994.5,416.0 L994.5,496.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1068.5,558.0 L1083.5,558.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1233.5,558.0 L1248.5,558.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1324.5,618.0 L1324.5,783.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1332.5" y="704.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Summary</text>
+<path d="M1398.5,834.0 L1413.5,834.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1489.5,785.0 L1489.5,620.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<text x="1497.5" y="706.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Logged</text>
+<path d="M1563.5,834.0 L1654.5,834.0 L1654.5,751.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1654.5,649.0 L1654.5,620.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="1662.5" y="638.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Request</text>
+<path d="M1728.5,700.0 L1743.0,700.0 L1743.0,834.0 L1755.5,834.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M1819.5,782.0 L1819.5,700.0 L1908.5,700.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1827.5" y="745.0" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Yes</text>
+<path d="M1881.5,834.0 L2073.5,834.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="1977.5" y="825.0" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0" font-style="italic">No</text>
+<path d="M1984.5,651.0 L1984.5,620.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<text x="1992.5" y="639.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Hold notice</text>
+<path d="M2058.5,700.0 L2149.5,700.0 L2149.5,783.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="2157.5" y="745.5" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Case ends</text>
+<path d="M2223.5,834.0 L2314.5,834.0 L2314.5,620.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="2322.5" y="731.0" font-size="11.5" font-weight="700" fill="#2F8F95" text-anchor="start" letter-spacing="0" font-style="italic">Hold lifted</text>
+<rect x="40.0" y="928.0" width="2365.0" height="104.0" rx="14" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.5"/>
+<rect x="40.0" y="928.0" width="274.0" height="104.0" rx="14" fill="#1C2B4A" stroke="none" stroke-width="1.5"/>
+<rect x="294.0" y="928.0" width="20.0" height="104.0" rx="0" fill="#1C2B4A" stroke="none" stroke-width="1.5"/>
+<text x="62.0" y="974.0" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.6" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">GOVERN &amp; PROTECT</text>
+<text x="62.0" y="998.0" font-size="13" font-weight="400" fill="#C9D6EA" text-anchor="start" letter-spacing="0" font-style="italic">Always on, at every step</text>
+<rect x="339.0" y="959.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<ellipse cx="360.0" cy="976.0" rx="6" ry="6" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<rect x="351.0" y="978.0" width="18.0" height="13.0" rx="2.5" fill="#E3F1F2" stroke="#2F8F95" stroke-width="2"/>
+<path d="M360.0,983.0 L360.0,986.0" fill="none" stroke="#2F8F95" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394.0" y="976.0" font-size="16" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">Need-to-know access</text>
+<text x="394.0" y="997.0" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Medical and personal data for claim team only</text>
+<path d="M836.8,950.0 L836.8,1010.0" fill="none" stroke="#A9CFD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="851.8" y="959.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<ellipse cx="870.2" cy="977.5" rx="7" ry="7" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M875.2,982.5 L882.2,989.5" fill="none" stroke="#2F8F95" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="906.8" y="976.0" font-size="16" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">Audit trail</text>
+<text x="906.8" y="997.0" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Every view, change, share and payment logged</text>
+<path d="M1349.5,950.0 L1349.5,1010.0" fill="none" stroke="#A9CFD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1364.5" y="959.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<rect x="1376.5" y="969.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1380.5,975.0 L1390.5,975.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1381.0,983.0 L1384.0,986.0 L1390.0,980.0" fill="none" stroke="#2F8F95" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1419.5" y="976.0" font-size="16" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">Legal hold</text>
+<text x="1419.5" y="997.0" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Overrides retention while a suit is open</text>
+<path d="M1862.2,950.0 L1862.2,1010.0" fill="none" stroke="#A9CFD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1877.2" y="959.0" width="42.0" height="42.0" rx="11" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<rect x="1889.2" y="969.0" width="18.0" height="22.0" rx="2.5" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1893.2,976.0 L1903.2,976.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1893.2,980.0 L1903.2,980.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1893.2,984.0 L1899.2,984.0" fill="none" stroke="#2F8F95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1932.2" y="976.0" font-size="16" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">Retention</text>
+<text x="1932.2" y="997.0" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Clock starts when the claim closes</text>
+<ellipse cx="53.0" cy="1062.0" rx="13" ry="13" fill="#1C2B4A" stroke="none" stroke-width="2"/>
+<text x="53.0" y="1066.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0">1</text>
+<text x="72.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Step</text>
+<polygon points="144,1051.0 157.0,1062 144,1073.0 131.0,1062" fill="#FFFFFF" stroke="#1C2B4A" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="164.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Decision</text>
+<rect x="250.0" y="1052.0" width="120.0" height="20.0" rx="10" fill="#E3F1F2" stroke="none" stroke-width="1.5"/>
+<text x="310.0" y="1066.0" font-size="10.5" font-weight="700" fill="#2F8F95" text-anchor="middle" letter-spacing="0">Capability</text>
+<text x="380.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">ECM capability used (from the layered view)</text>
+<path d="M678.0,1062.0 L718.0,1062.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="728.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Main flow</text>
+<path d="M828.0,1062.0 L868.0,1062.0" fill="none" stroke="#2F8F95" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<text x="878.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Request, reply or lookup</text>
+<rect x="1068.0" y="1052.0" width="30.0" height="20.0" rx="5" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.4"/>
+<text x="1108.0" y="1066.5" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start" letter-spacing="0">Outside the insurer</text>
+<rect x="40.0" y="1092.0" width="2365.0" height="94.0" rx="16" fill="#FFFFFF" stroke="#A9CFD3" stroke-width="1.5"/>
+<rect x="73.0" y="1130.0" width="22.0" height="24.0" rx="3" fill="none" stroke="#1C2B4A" stroke-width="2.2"/>
+<rect x="79.0" y="1126.0" width="10.0" height="6.0" rx="2" fill="#1C2B4A" stroke="none" stroke-width="1.5"/>
+<path d="M79.0,1142.0 L82.5,1145.5 L89.5,1138.0" fill="none" stroke="#1C2B4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114.0" y="1150.0" font-size="30" font-weight="700" fill="#1C2B4A" text-anchor="start" letter-spacing="0.6" font-family="'Helvetica Neue', 'Arial Narrow', Arial, sans-serif" font-stretch="condensed">THE RESULT</text>
+<path d="M312.0,1112.0 L312.0,1166.0" fill="none" stroke="#A9CFD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="356.0" cy="1139.0" rx="9" ry="9" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M351.5,1139.5 L354.8,1142.8 L360.8,1135.8" fill="none" stroke="#2F8F95" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380.0" y="1135.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Adjusters get the facts</text>
+<text x="380.0" y="1157.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">without reading every page</text>
+<ellipse cx="1044.3" cy="1139.0" rx="9" ry="9" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1039.8,1139.5 L1043.1,1142.8 L1049.1,1135.8" fill="none" stroke="#2F8F95" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1068.3" y="1135.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">Sensitive records seen only</text>
+<text x="1068.3" y="1157.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">by people who need them</text>
+<ellipse cx="1732.7" cy="1139.0" rx="9" ry="9" fill="none" stroke="#2F8F95" stroke-width="2"/>
+<path d="M1728.2,1139.5 L1731.5,1142.8 L1737.5,1135.8" fill="none" stroke="#2F8F95" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1756.7" y="1135.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">The file stands up in court</text>
+<text x="1756.7" y="1157.0" font-size="16.5" font-weight="600" fill="#1C2B4A" text-anchor="start" letter-spacing="0">and with regulators</text>
+</svg>

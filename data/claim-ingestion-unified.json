@@ -1,0 +1,42 @@
+{
+  "title": "One claim, many sources: how every file becomes consistent",
+  "subtitle": "Read top to bottom: files arrive in any format, ECM capabilities standardise them, one claim file comes out",
+  "layers": [
+    {"kind": "cards", "name": "Sources", "question": "Where files come from", "items": [
+      {"icon": "user",     "title": "Insured portal",  "detail": "Forms • photos • video"},
+      {"icon": "mail",     "title": "Broker email",    "detail": "Emails • zip attachments"},
+      {"icon": "inbox",    "title": "Mailroom",        "detail": "Paper • fax scans"},
+      {"icon": "app",      "title": "Field adjuster",  "detail": "Mobile photos • reports"},
+      {"icon": "building", "title": "Vendors",         "detail": "Invoices • spreadsheets"},
+      {"icon": "code",     "title": "Partner systems", "detail": "XML • JSON feeds"}
+    ]},
+    {"kind": "groups", "name": "Capabilities", "question": "Same steps for every file", "groups": [
+      {"name": "Collect", "icon": "inbox", "items": [
+        {"title": "One intake point",  "detail": "Every channel, one queue"},
+        {"title": "Unpack + split",    "detail": "Zips • emails • bundles"},
+        {"title": "Remove duplicates", "detail": "Same file sent twice"}
+      ]},
+      {"name": "Standardise", "icon": "doc", "items": [
+        {"title": "Convert to PDF/A", "detail": "Original kept alongside"},
+        {"title": "OCR every page",   "detail": "Scans become searchable"},
+        {"title": "Standard naming",  "detail": "Claim no. • type • date"}
+      ]},
+      {"name": "Understand", "icon": "search", "items": [
+        {"title": "Classify type",    "detail": "Invoice • report • medical"},
+        {"title": "Extract fields",   "detail": "Claim no. • dates • amounts"},
+        {"title": "Confidence check", "detail": "Low score goes to review"}
+      ]},
+      {"name": "Connect + govern", "icon": "lock", "items": [
+        {"title": "Link to claim ID",  "detail": "Plus policy and parties"},
+        {"title": "Access + masking",  "detail": "Medical and PII protected"},
+        {"title": "Audit + retention", "detail": "Logged from first touch"}
+      ]}
+    ]},
+    {"kind": "foundation", "name": "Outcome", "question": "What everyone sees", "icon": "doc",
+     "title": "Unified claim file", "subtitle": "One ID • one format • one set of tags",
+     "traits": ["One ID", "Same format", "Same tags", "Searchable", "Originals", "Audited"]}
+  ],
+  "result": ["Every file in one place\nunder one claim ID",
+             "Same format and tags\nwhatever the source",
+             "Handlers search the file\ninstead of chasing it"]
+}
